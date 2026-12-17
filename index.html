@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freestack creator codes</title>
+<meta name="claude:search" content="A minimal, searchable table of discount codes and referral links that creators share in their YouTube videos, podcasts, blogs and newsletters for creator tools like music libraries, recording studios and website builders. Visitors search, filter by tool type and where the code was shared, sort by newest or biggest offer, and copy a code in one click. It looks like a clean job board list, black on white with thin rules.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0f10);--ink:light-dark(#0f0f10,#ededed);--mute:light-dark(#6b6b70,#9a9aa0);--line:light-dark(#ececee,#232326);--hov:light-dark(#f7f7f8,#17171a);--acc:#ff4f00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.w{max-width:1120px;margin:0 auto;padding-inline:max(16px,4vw)}
+
+header .w{display:flex;align-items:center;gap:24px;height:60px;border-bottom:1px solid var(--line)}
+.logo{font-weight:600;font-size:16px;display:flex;gap:8px;align-items:center}
+.logo i{width:10px;height:10px;background:var(--acc);border-radius:2px}
+header nav{display:flex;gap:4px;font-size:14px}
+header nav a{padding:8px 10px;border-radius:8px;color:var(--mute)}
+header nav a[aria-current]{color:var(--ink)}
+header nav a span{color:var(--mute);margin-left:4px}
+.join{margin-left:auto;font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:8px}
+.join:hover{border-color:var(--ink)}
+
+.intro{padding-block:48px 28px}
+h1{font-size:clamp(32px,4.6vw,46px);line-height:1.05;font-weight:600;letter-spacing:-.02em;margin:0;max-width:18ch}
+.intro p{color:var(--mute);margin:14px 0 0;max-width:60ch;font-size:16px}
+.intro p b{color:var(--ink);font-weight:500}
+
+.tools{display:grid;gap:12px;padding-bottom:12px}
+.sbox{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:0 14px;height:48px}
+.sbox:focus-within{border-color:var(--ink)}
+.sbox svg{width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:2;flex:none}
+.sbox input{flex:1;border:0;background:none;outline:none;height:100%}
+.f{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.f select{appearance:none;border:1px solid var(--line);background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;border-radius:8px;height:40px;padding:0 32px 0 12px;font-size:14px}
+.f select.on{border-color:var(--ink)}
+.f .sort{margin-left:auto}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;min-height:28px;font-size:13px}
+.chip{border:0;background:var(--hov);border-radius:6px;padding:4px 8px;font-size:13px}
+.chip::after{content:" ×";color:var(--mute)}
+.clr{border:0;background:none;color:var(--mute);font-size:13px;text-decoration:underline}
+
+.meta{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute);padding:14px 0 8px;border-bottom:1px solid var(--ink)}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:500;font-size:13px;color:var(--mute);padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+td{padding:14px 12px 14px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+tbody tr:hover{background:var(--hov)}
+.who{display:flex;gap:12px;align-items:center}
+.av{width:32px;height:32px;border-radius:50%;background:var(--hov);border:1px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:600;flex:none}
+.who b{display:block;font-weight:500}
+.who small,.c-tool small{color:var(--mute);font-size:13px}
+.c-tool b{display:block;font-weight:500}
+.off{font-weight:500}
+.code{font:500 13px "Geist Mono",ui-monospace,monospace;border:1px dashed var(--mute);background:none;border-radius:6px;padding:6px 10px;min-height:36px;white-space:nowrap}
+.code:hover{border-color:var(--acc);color:var(--acc)}
+.code.ok{border-style:solid;border-color:var(--acc);color:var(--acc)}
+.lnk{font-size:13px;color:var(--mute);white-space:nowrap}
+.src{font-size:13px;white-space:nowrap}
+.src a{border-bottom:1px solid var(--line)}
+.src a:hover{border-color:var(--ink)}
+.age{font-size:13px;color:var(--mute);white-space:nowrap}
+.age.new{color:var(--acc)}
+.age.old::after{content:" · may be expired"}
+.empty{padding:48px 0;text-align:center;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);padding:16px 0 48px;max-width:70ch}
+
+.how{border-top:1px solid var(--line)}
+.how .w{padding-block:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.how h3{font-size:15px;font-weight:600;margin:0 0 6px}
+.how p{margin:0;color:var(--mute);font-size:14px}
+footer .w{border-top:1px solid var(--line);padding-block:24px;font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media(max-width:760px){
+  header nav{display:none}
+  .f .sort{margin-left:0}
+  thead{display:none}
+  tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+  td{border:0;padding:0}
+  td.c-who{grid-column:1}td.c-code{grid-column:2;grid-row:1;align-self:center}
+  td.c-tool,td.c-off,td.c-src{grid-column:1/-1;font-size:14px}
+  td.c-tool{padding-left:44px}td.c-off{padding-left:44px}td.c-src{padding-left:44px;display:flex;gap:10px}
+  td.c-tool b{display:inline}td.c-tool small::before{content:" · "}
+  .how .w{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a class="logo" href="#top"><i></i>freestack</a>
+  <nav><a href="#codes" aria-current="page">Codes <span id="nAll"></span></a><a href="#how">How it works</a></nav>
+  <a class="join" href="#how">Submit a code</a>
+</div></header>
+
+<main id="top">
+<section class="w intro">
+  <h1>Creator codes for creator tools</h1>
+  <p>Discounts and referral links that <b>creators</b> share in their videos, podcasts and newsletters, not offers from the companies. Each row links back to where the creator posted it.</p>
+</section>
+
+<section class="w tools" id="codes">
+  <label class="sbox"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search creator, tool or code" aria-label="Search"></label>
+  <div class="f">
+    <select id="fcat" aria-label="Tool type"><option value="">Tool type</option></select>
+    <select id="fwhere" aria-label="Shared on"><option value="">Shared on</option></select>
+    <select id="ftype" aria-label="Offer"><option value="">Offer</option><option value="code">Has a code</option><option value="link">Link only</option><option value="free">Free time</option></select>
+    <select id="sort" class="sort" aria-label="Sort"><option value="rel">Relevant</option><option value="new">Newest</option><option value="big">Biggest offer</option></select>
+  </div>
+  <div class="chips" id="chips"></div>
+</section>
+
+<section class="w">
+  <div class="meta"><span id="count"></span><span>Click a code to copy it</span></div>
+  <table>
+    <thead><tr><th>Creator</th><th>Tool</th><th>Offer</th><th>Code</th><th>Source</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="note">Codes were collected from creators' public pages and video descriptions in December 2026 and have not been tested at checkout. Creators usually earn a commission on them. Check terms before you pay.</p>
+</section>
+</main>
+
+<section class="how" id="how"><div class="w">
+  <div><h3>Only creator codes</h3><p>Every code here was posted by a person who makes content: a YouTuber, podcaster, blogger or newsletter writer. No brand promo pages, no coupon aggregators.</p></div>
+  <div><h3>Always with a source</h3><p>Each row links to the video, post or page where the creator shared it, with the date it was posted when we know it.</p></div>
+  <div><h3>Old codes are flagged</h3><p>Anything posted more than a year ago is marked as possibly expired, so you know which ones to double-check.</p></div>
+</div></section>
+
+<footer><div class="w"><span>freestack, creator codes for creator tools</span><span>Not affiliated with the creators or tools listed</span></div></footer>
+
+<script>
+{
+// [creator, creatorSub, tool, cat, offer, value(0-100 for sort), code|"", kind code/link, free?, where, posted YYYY-MM|"", url]
+const D=[
+["Simon Songhurst","Filmmaker, YouTube","Epidemic Sound","Music & SFX","50% off first 2 paid months, after 30-day trial",60,"SIMON50",1,"Website","2026-11","https://www.simonsonghurst.co/epidemic-sound-promo-code"],
+["Simon Songhurst","Filmmaker, YouTube","Soundstripe","Music & SFX","10% off",10,"SIMON10",0,"Website","2024-06","https://www.simonsonghurst.com/links-codes/2024/6/26/soundstripe"],
+["Simon Songhurst","Filmmaker, YouTube","Artlist","Music & SFX","Extra free months on annual plans",30,"",1,"Website","","https://www.simonsonghurst.com/artlist-discount-code"],
+["Primal Video","Justin Brown, YouTube","Epidemic Sound","Music & SFX","50% off first 2 months after 7-day trial",55,"PRIMALVIDEO50",0,"YouTube","2024-10","https://www.youtube.com/post/UgkxwSJpkK2vUiVtZMhaOnz0YGGbE_j14Kzs"],
+["Skookum Films","Filmmaker blog","Artlist","Music & SFX","1 free month via referral link",25,"",1,"Website","2026-01","https://skookumfilms.com/artlist-discount-code/"],
+["Nuno Sá Pessoa","Photographer, YouTube","Musicbed","Music & SFX","1 free month via link",25,"",1,"Website","2026-01","https://nunosapessoa.com/musicbed-discount-code/"],
+["Freelance Video Collective","Video freelancer community","Motion Array","Templates & stock","2 months free on annual plans",35,"",1,"Website","2026-11","https://www.freelancevideocollective.com/discount-codes/motion-array/"],
+["Amanda Hughes","Podcaster, UK","Riverside","Recording","20% off",20,"AMANDAHUGHES20",0,"Blog","","https://www.amandahughes.uk/post/riverside-discount-code"],
+["Mara Kucirek","Podcaster","Riverside","Recording","20% off",20,"MARA20",0,"Blog","","https://marakucirek.com/riverside-fm-coupon-code"],
+["Elizabeth McCravy","Business coach, podcast","Riverside","Recording","20% off",20,"ELIZABETH",0,"Blog","2026-01","https://elizabethmccravy.com/riverside-coupon-code"],
+["Out of Line","Podcast","Riverside","Recording","20% off first payment, monthly or annual",20,"OOLP20",0,"Podcast","2026-12","https://outoflinepod.com/blog/riverside-promo-code/"],
+["Jamie Maglietta","OnCamReady, Substack","Riverside","Recording","15% off subscription",15,"OCR15",0,"Substack","2025-09","https://www.oncamready.com/blog/contentstudio"],
+["Marielou Mandl","YouTube","Ecamm Live","Streaming","15% off first bill, whole first year on annual",15,"MARIELOU",0,"Website","2026-10","https://www.marieloumandl.com/ecamm"],
+["Pow Wows","Podcast","Ecamm Live","Streaming","15% off first payment",15,"POWWOWS",0,"Podcast","","https://ecamm.com/powwows/"],
+["Clockwise","Tech podcast","Ecamm Live","Streaming","1 month free on any plan",30,"CLOCKWISE",1,"Podcast","","https://ecamm.com/clockwise/"],
+["Peter McKinnon","Filmmaker, YouTube","Squarespace","Website","10% off first website or domain",10,"MCKINNON",0,"YouTube","","https://www.youtube.com/watch?v=hZao5h3E1fg"],
+["Sara Dietschy","Tech, YouTube","Squarespace","Website","10% off first website or domain",10,"SARADIETSCHY",0,"YouTube","","https://www.youtube.com/watch?v=KChOEI1qPD4"],
+["Gee Derrick","Creator educator, TikTok","Squarespace","Website","10% off first website or domain",10,"GEE",0,"TikTok","2023-08","https://www.tiktok.com/@gee_derrick/video/7262829871536114945"]
+].map(([who,sub,tool,cat,offer,val,code,free,where,posted,url],i)=>({i,who,sub,tool,cat,offer,val,code,free:!!free,where,posted,url}));
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const now=new Date(),nowM=now.getFullYear()*12+now.getMonth();
+const ageM=p=>{if(!p)return null;const[y,m]=p.split('-').map(Number);return nowM-(y*12+m-1)};
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt=p=>{const a=ageM(p);if(a===null)return['Date unknown',''];if(a<1)return['This month','new'];const[y,m]=p.split('-');return[MON[m-1]+' '+y,a>12?'old':'']};
+
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const S=Object.assign({q:'',cat:'',where:'',type:'',sort:'rel'},store.get('fs2',{}));
+
+const fill=(id,vals)=>$(id).insertAdjacentHTML('beforeend',vals.map(v=>`<option>${esc(v)}</option>`).join(''));
+fill('fcat',[...new Set(D.map(d=>d.cat))].sort());
+fill('fwhere',[...new Set(D.map(d=>d.where))].sort());
+$('nAll').textContent=D.length;
+
+const rel=d=>{const a=ageM(d.posted);return (a===null?6:Math.max(0,12-a))*3+d.val/10+(d.code?2:0)};
+const SORT={rel:(a,b)=>rel(b)-rel(a),new:(a,b)=>(ageM(a.posted)??999)-(ageM(b.posted)??999),big:(a,b)=>b.val-a.val};
+
+function render(){
+  const q=S.q.trim().toLowerCase();
+  const r=D.filter(d=>(!S.cat||d.cat===S.cat)&&(!S.where||d.where===S.where)&&
+    (!S.type||(S.type==='code'?d.code:S.type==='link'?!d.code:d.free))&&
+    (!q||[d.who,d.sub,d.tool,d.cat,d.offer,d.code].join(' ').toLowerCase().includes(q))).sort(SORT[S.sort]);
+  $('count').textContent=`Showing ${r.length} of ${D.length} codes`;
+  $('rows').innerHTML=r.length?r.map(d=>{const[t,c]=fmt(d.posted);return `<tr>
+    <td class="c-who"><div class="who"><span class="av">${esc(d.who[0])}</span><div><b>${esc(d.who)}</b><small>${esc(d.sub)}</small></div></div></td>
+    <td class="c-tool"><b>${esc(d.tool)}</b><small>${esc(d.cat)}</small></td>
+    <td class="c-off"><span class="off">${esc(d.offer)}</span></td>
+    <td class="c-code">${d.code?`<button class="code" type="button" data-c="${esc(d.code)}" aria-label="Copy code ${esc(d.code)}">${esc(d.code)}</button>`:`<span class="lnk">Link only</span>`}</td>
+    <td class="c-src"><span class="src"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.where)} ↗</a></span> <span class="age ${c}">${t}</span></td>
+  </tr>`}).join(''):`<tr><td colspan="5" class="empty">No codes match. Try a different search or clear the filters.</td></tr>`;
+  const ch=[['cat',S.cat],['where',S.where],['type',S.type&&$('ftype').selectedOptions[0]?.text],['q',S.q&&'“'+S.q+'”']].filter(x=>x[1]);
+  $('chips').innerHTML=ch.map(([k,v])=>`<button class="chip" type="button" data-k="${k}">${esc(v)}</button>`).join('')+(ch.length?`<button class="clr" type="button" id="clr">Clear all</button>`:'');
+  for(const[id,k]of[['fcat','cat'],['fwhere','where'],['ftype','type']]){$(id).value=S[k];$(id).classList.toggle('on',!!S[k])}
+  $('q').value=S.q;$('sort').value=S.sort;
+  store.set('fs2',S);
+}
+
+for(const[id,k]of[['fcat','cat'],['fwhere','where'],['ftype','type'],['sort','sort']])$(id).addEventListener('change',e=>{S[k]=e.target.value;render()});
+$('q').addEventListener('input',e=>{S.q=e.target.value;render()});
+$('chips').addEventListener('click',e=>{if(e.target.id==='clr'){Object.assign(S,{q:'',cat:'',where:'',type:''});return render()}const k=e.target.dataset.k;if(k){S[k]='';render()}});
+$('rows').addEventListener('click',async e=>{const b=e.target.closest('[data-c]');if(!b)return;const c=b.dataset.c;
+  try{await navigator.clipboard.writeText(c);b.textContent='Copied';}catch(err){b.textContent=c+' ✓';}
+  b.classList.add('ok');setTimeout(()=>{b.textContent=c;b.classList.remove('ok')},1400)});
+
+render();
+}
+</script>
+</body>
+</html>
